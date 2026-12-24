@@ -21,7 +21,7 @@ for filename in uploaded.keys():
     print("\nOriginal Image:", filename)
     cv2_imshow(img)
 
-    # Save image with new name
+    # Save image with new name image
     saved_name = "saved_" + filename
     cv2.imwrite(saved_name, img)
 
